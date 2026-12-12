@@ -1,3 +1,25 @@
 void main() {
+    BankAccount bankAccountForUser1 = new BankAccount("Xalid" , 12);
+    BankAccount bankAccountForUser2 = new BankAccount("Selcan" , 32);
+    System.out.println("======  Balance Before Deposit and Witdrawal For User 1  ======");
+    System.out.println(bankAccountForUser1.displayBalance());
 
+    System.out.println("======  Balance Before Deposit and Witdrawal For User 2  ======");
+    System.out.println(bankAccountForUser2.displayBalance());
+
+    System.out.println("======  Balance After Deposit For User 1  ======");
+    bankAccountForUser1.deposit(12);
+    System.out.println(bankAccountForUser1.displayBalance());
+
+    System.out.println("======  Balance After Deposit For User 2  ======");
+    bankAccountForUser2.deposit(40);
+    System.out.println(bankAccountForUser2.displayBalance());
+
+    System.out.println("======  Balance After Withdraw For User 1  ======");
+    bankAccountForUser1.withdraw(30);
+    System.out.println(bankAccountForUser1.displayBalance());
+
+    System.out.println("======  Balance After Witdrawal For User 2  ======");
+    bankAccountForUser2.withdraw(21);
+    System.out.println(bankAccountForUser2.displayBalance());
 }
