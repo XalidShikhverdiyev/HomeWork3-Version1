@@ -36,22 +36,5 @@ void main() {
 
     System.out.println("=== For Dog ===");
 
-    Dog dog = new Dog("Bobik");
-    System.out.println(dog.makeSound());
-    System.out.println(dog.eat());
-    System.out.println(dog.sleep());
 
-    System.out.println("=== For Cat ===");
-
-    Cat cat = new Cat("CotLeapol");
-    System.out.println(cat.makeSound());
-    System.out.println(cat.eat());
-    System.out.println(cat.sleep());
-
-    System.out.println("=== For Bird ===");
-
-    Bird bird = new Bird("CivCiv");
-    System.out.println(bird.makeSound());
-    System.out.println(bird.eat());
-    System.out.println(bird.sleep());
 }
