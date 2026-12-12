@@ -12,6 +12,6 @@ public class CreditCardPayment extends Payment {
     @Override
     public void pay() {
         String lastFour = cardNumber.substring(cardNumber.length() - 4);
-        System.out.println("Paid " + getAmount() + " by credit card ending in " + lastFour + ".");
+        System.out.println("Paid " + getAmount() + " by credit card ending in " + lastFour);
     }
 }

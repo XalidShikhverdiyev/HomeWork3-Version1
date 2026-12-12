@@ -8,7 +8,7 @@ public class CashPayment extends Payment {
 
     @Override
     public void pay() {
-        System.out.println("Paid " + getAmount() + " in cash at the counter.");
+        System.out.println("Paid " + getAmount() + " in cash at the counter");
     }
 }
 
