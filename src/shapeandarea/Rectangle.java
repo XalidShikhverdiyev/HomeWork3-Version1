@@ -1,0 +1,32 @@
+package shapeandarea;
+
+public class Rectangle extends Shape{
+    private double line1;
+    private double line2;
+
+    public Rectangle(double line1, double line2) {
+        this.line1 = line1;
+        this.line2 = line2;
+    }
+
+    public double getLine1() {
+        return line1;
+    }
+
+    public void setLine1(double line1) {
+        this.line1 = line1;
+    }
+
+    public double getLine2() {
+        return line2;
+    }
+
+    public void setLine2(double line2) {
+        this.line2 = line2;
+    }
+
+    @Override
+    public String calculateArea(){
+        return "area is:" + getLine1() * getLine2();
+    }
+}
