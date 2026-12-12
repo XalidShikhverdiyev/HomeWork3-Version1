@@ -22,4 +22,13 @@ void main() {
     System.out.println("======  Balance After Witdrawal For User 2  ======");
     bankAccountForUser2.withdraw(21);
     System.out.println(bankAccountForUser2.displayBalance());
+
+    System.out.println("=== For Student ===");
+
+    Student student = new Student("Ali" , 20 , 85);
+
+    System.out.println("Example output:");
+    System.out.println(student.study());
+    System.out.println(student.introduce());
+    System.out.println(student.displayGrade());
 }
